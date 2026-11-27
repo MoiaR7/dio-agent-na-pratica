@@ -74,24 +74,24 @@ Objetivo: [tirar uma ideia do papel].
 
 ## Minha entrega
 
-Edite este README pelo lápis, role até aqui e cole (Ctrl+V) um print de cada passo, sem dados pessoais.
-
 ### Configure
 
-_Cole o print do DIO Agent se apresentando._
+<img width="1162" height="787" alt="image" src="https://github.com/user-attachments/assets/89b79d5a-f441-45a6-bde9-7686319f596f" />
+
 
 ### Estudar
 
-_Cole o print da explicação._
+<img width="1057" height="732" alt="image" src="https://github.com/user-attachments/assets/631996f8-b0a9-4cb1-856a-6c34c4a861d7" />
+
 
 ### Praticar
 
-_Cole o print da dica que destravou você._
+<img width="1042" height="681" alt="image" src="https://github.com/user-attachments/assets/ec064c31-5809-4c69-9a15-05c5374bea3b" />
+
 
 ### Planejar
 
-_Cole o print do seu plano de estudos._
+<img width="1052" height="665" alt="image" src="https://github.com/user-attachments/assets/1c38f8d7-3094-4c31-8b6b-e99e026205cd" />
 
 ### Como foi para você
 
-_Conte em poucas linhas como foi usar o DIO Agent pela primeira vez._
